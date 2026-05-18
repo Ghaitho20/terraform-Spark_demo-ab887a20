@@ -1,0 +1,6 @@
+aws_region               = "us-east-1"
+scripts_bucket_base_name  = "etl-scripts"
+data_bucket_base_name     = "etl-data"
+output_bucket_base_name   = "etl-output"
+glue_role_base_name       = "etl-glue-role"
+glue_job_base_name        = "etl-count-job"
